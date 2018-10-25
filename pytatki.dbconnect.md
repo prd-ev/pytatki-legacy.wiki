@@ -1,0 +1,6 @@
+[dbconnect.py](https://github.com/PRD-ev/pytatki/blob/release/1.0/pytatki/dbconnect.py) - module with functions allowing to operate on the database
+
+# List of functions
+- [`connection`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.connection)
+- [`create_usergroup`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_usergroup)
+- [`has_access_to_ note`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.has_access_to_note)
