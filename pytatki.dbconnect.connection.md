@@ -1,4 +1,4 @@
-[`connection()`](https://github.com/PRD-ev/pytatki/blob/release/1.0/pytatki/dbconnect.py#L11) - This function returns cursor and connection objects used later to operate on database
+[`connection`](https://github.com/PRD-ev/pytatki/blob/release/1.0/pytatki/dbconnect.py#L11) - This function returns cursor and connection objects used later to operate on database
 ```
 connection(
     host=CONFIG['DATABASE']['DB_HOST'],
