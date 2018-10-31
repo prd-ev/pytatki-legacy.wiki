@@ -1,4 +1,4 @@
-[`create_usergroup`](https://github.com/PRD-ev/pytatki/blob/release/1.0/pytatki/dbconnect.py#L24) - This function adds new usergroup to the database and returns its id
+[`create_usergroup()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L24) - This function adds new usergroup to the database and returns its id
 ```
 create_usergroup(
     conn,
