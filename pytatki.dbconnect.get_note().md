@@ -4,8 +4,8 @@ get_note(
     id_note,
     id_user)
 ```
-`id_note` - id of note
-`id_user` - these needs to be passed to verify if user has access to note
+- `id_note` - id of note
+- `id_user` - these needs to be passed to verify if user has access to note
 # Examples
 ```
 import pytatki
