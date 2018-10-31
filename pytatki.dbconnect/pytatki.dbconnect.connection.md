@@ -8,6 +8,10 @@ connection(
     charset='utf8mb4',
     cursorclass=pymysql.cursors.DictCursor)
 ```
+---
+Sometimes functions needs connection as argument. That means they will modify data in DB. That is used to allow to call more function in one transaction, what we really suggest.
+***
+
 # Example:
 ```
 import pytatki
