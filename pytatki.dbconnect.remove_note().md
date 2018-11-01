@@ -1,3 +1,4 @@
+# v1.0.1
 [`remove_note()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L77) - moves note to trash and creates new action on note about it
 ```
 remove_note(
