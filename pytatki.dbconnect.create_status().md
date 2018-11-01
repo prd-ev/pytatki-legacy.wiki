@@ -1,3 +1,4 @@
+# v1.0.1
 [`create_status()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L124) - create new status and return its id. It's an admin-tool to customize logic of the application. It can be used when you like to i.e. hide some record, but not to remove it. In some cases you will need to the edit existing functions.
 ```
 create_status(
