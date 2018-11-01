@@ -1,3 +1,4 @@
+# v1.0.1
 [`add_user_to_usergroup()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L86) - adds user to usergroup and returns id of record in `user_membership`
 ```
 add_user_to_usergroup(
