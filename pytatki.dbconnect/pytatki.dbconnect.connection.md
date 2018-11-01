@@ -1,3 +1,5 @@
+# v1.0.1
+
 [`connection()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L11) - This function returns cursor and connection objects used later to operate on database
 ```
 connection(
