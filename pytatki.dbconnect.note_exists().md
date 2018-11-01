@@ -1,3 +1,4 @@
+# v1.0.1
 [`note_exists()`](https://github.com/PRD-ev/pytatki/blob/release/1.0/pytatki/dbconnect.py#L61) - checks if note exists
 ```
 note_exists(
