@@ -8,3 +8,5 @@
 - [`note_exists()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.note_exists())
 - [`create_action()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_action())
 - [`remove_note()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.remove_note())
+- [`add_user_to_usergroup()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.add_user_to_usergroup())
+- [`create_notegroup()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_notegroup())
