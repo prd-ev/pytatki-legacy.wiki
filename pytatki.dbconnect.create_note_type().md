@@ -1,3 +1,4 @@
+# v1.0.1
 [`create_note_type()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L132) - create new note type and return its id. It's an admin-tool to customize logic of the application. In some cases, you will need to edit some of the existing functions.
 ```
 create_note_type(
