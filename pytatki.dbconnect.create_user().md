@@ -1,3 +1,4 @@
+# v1.0.1
 [`create_user()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L140) - create new user and return its id
 ```
 create_user(
