@@ -1,3 +1,4 @@
+# v1.0.1
 [`create_note()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L150) - creates note and returns its id. It also creates action about it.
 ```
 create_note(
