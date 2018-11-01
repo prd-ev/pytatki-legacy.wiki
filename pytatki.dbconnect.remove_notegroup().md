@@ -1,3 +1,4 @@
+# v1.0.1
 [`remove_notegroup()`](https://github.com/PRD-ev/pytatki/blob/master/pytatki/dbconnect.py#L112) - if notegroup is empty removes it and return True, else returns False
 ```
 remove_notegroup(
