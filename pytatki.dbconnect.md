@@ -12,3 +12,8 @@
 - [`create_notegroup()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_notegroup())
 - [`notegroup_empty()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.notegroup_empty())
 - [`remove_notegroup()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.remove_notegroup())
+- [`create_status()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_status())
+- [`create_note_type()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_note_type())
+- [`create_user()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_user())
+- [`create_note()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_note())
+- `remove_user()`
