@@ -2,8 +2,8 @@
 
 # List of functions
 - [`connection()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.connection)
-- [`create_usergroup()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_usergroup)
-- [`has_access_to_ note()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.has_access_to_note)
+- [`create_usergroup()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_usergroup())
+- [`has_access_to_ note()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.has_access_to_note())
 - [`get_note()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.get_note())
 - [`note_exists()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.note_exists())
 - [`create_action()`](https://github.com/PRD-ev/pytatki/wiki/pytatki.dbconnect.create_action())
